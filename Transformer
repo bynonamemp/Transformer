@@ -1,0 +1,7 @@
+cd putanja/do/transformer_app
+git init
+git add .
+git commit -m "Početni Transformer prototip"
+git branch -M main
+git remote add origin https://github.com/TVOG_USERNAME/IME_REPOZITORIJA.git
+git push -u origin main
